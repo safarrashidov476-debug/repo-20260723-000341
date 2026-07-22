@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tts-engine xmlns:android="http://schemas.android.com/apk/res/android">
+    <voice android:name="uzb" android:locale="uzb" android:quality="400" android:latency="200" />
+    <voice android:name="rus" android:locale="rus" android:quality="400" android:latency="200" />
+    <voice android:name="eng" android:locale="eng" android:quality="400" android:latency="200" />
+</tts-engine>
